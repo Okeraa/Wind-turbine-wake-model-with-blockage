@@ -1,6 +1,9 @@
 function y =newfad0(x,a4i1,D,B,Ac,lz,ly)
 
-% x(1) as b4i1, x(2) as sigma1
+% x(1) is b4i1
+% x(2) is sigma1
+% y(1) is momentum conservation
+% y(2) is mass conservation
 
 Ad = pi*D^2/4;
 

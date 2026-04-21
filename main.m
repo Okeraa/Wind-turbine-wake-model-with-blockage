@@ -521,7 +521,6 @@ UTi20 = centrelineTi20(:,1);
 % Copxxx: wake centreline velocity deficit extratced from the simulations
 % Cmxxx: wake centreline velocity deficit predicted by the proposed new model with eddy viscosity extracted from the simulations
 % Ccpxxx: wake centreline velocity deficit predicted by the BP model
-% Ccaxxx: wake centreline velocity deficit predicted by the Ainslie model
 % CmGxxx: wake centreline velocity deficit predicted by the proposed new model with eddy viscosity model suggested by Gunn
 % nsxxx: position of starting point of the proposed new wake model with
 % vt_{sim} in the array X
@@ -535,21 +534,21 @@ UTi20 = centrelineTi20(:,1);
 % profile calculated using the momentum conservation and the wake
 % centreline velocity deficit extracted from the simulations
 
-[b4i1GCt36,sigma4iGCt36,b4i1Ct36,sigma4iCt36,CopCt36,CmCt36,CcpCt36,CcaCt36,CmGCt36,nsCt36,nspaCt36,nsGCt36,xnwmCt36,dpdxCt36,Ct_effCt36,sigmaRANSCt36]=complete_wake_model_with_mixing2(X,VTCt36,UCt36,ly0d1,lz0d1,D,Ct36,Uinf,tke10,L);
-[b4i1GCt6259,sigma4iGCt6259,b4i1Ct6259,sigma4iCt6259,CopCt6259,CmCt6259,CcpCt6259,CcaCt6259,CmGCt6259,nsCt6259,nspaCt6259,nsGCt6259,xnwmCt6259,dpdxCt6259,Ct_effCt6259,sigmaRANSCt6259]=complete_wake_model_with_mixing2(X,VTCt6259,UCt6259,ly0d1,lz0d1,D,Ct6259,Uinf,tke10,L);
-[b4i1GCt75,sigma4iGCt75,b4i1Ct75,sigma4iCt75,CopCt75,CmCt75,CcpCt75,CcaCt75,CmGCt75,nsCt75,nspaCt75,nsGCt75,xnwmCt75,dpdxCt75,Ct_effCt75,sigmaRANSCt75]=complete_wake_model_with_mixing2(X,VTCt75,UCt75,ly0d1,lz0d1,D,Ct75,Uinf,tke10,L);
-[b4i1GCt8889,sigma4iGCt8889,b4i1Ct8889,sigma4iCt8889,CopCt8889,CmCt8889,CcpCt8889,CcaCt8889,CmGCt8889,nsCt8889,nspaCt8889,nsGCt8889,xnwmCt8889,dpdxCt8889,Ct_effCt8889,sigmaRANSCt8889]=complete_wake_model_with_mixing2(X,VTCt8889,UCt8889,ly0d1,lz0d1,D,Ct8889,Uinf,tke10,L);
+[b4i1GCt36,sigma4iGCt36,b4i1Ct36,sigma4iCt36,CopCt36,CmCt36,CcpCt36,CmGCt36,nsCt36,nspaCt36,nsGCt36,xnwmCt36,dpdxCt36,Ct_effCt36,sigmaRANSCt36]=complete_wake_model_with_mixing2(X,VTCt36,UCt36,ly0d1,lz0d1,D,Ct36,Uinf,tke10,L);
+[b4i1GCt6259,sigma4iGCt6259,b4i1Ct6259,sigma4iCt6259,CopCt6259,CmCt6259,CcpCt6259,CmGCt6259,nsCt6259,nspaCt6259,nsGCt6259,xnwmCt6259,dpdxCt6259,Ct_effCt6259,sigmaRANSCt6259]=complete_wake_model_with_mixing2(X,VTCt6259,UCt6259,ly0d1,lz0d1,D,Ct6259,Uinf,tke10,L);
+[b4i1GCt75,sigma4iGCt75,b4i1Ct75,sigma4iCt75,CopCt75,CmCt75,CcpCt75,CmGCt75,nsCt75,nspaCt75,nsGCt75,xnwmCt75,dpdxCt75,Ct_effCt75,sigmaRANSCt75]=complete_wake_model_with_mixing2(X,VTCt75,UCt75,ly0d1,lz0d1,D,Ct75,Uinf,tke10,L);
+[b4i1GCt8889,sigma4iGCt8889,b4i1Ct8889,sigma4iCt8889,CopCt8889,CmCt8889,CcpCt8889,CmGCt8889,nsCt8889,nspaCt8889,nsGCt8889,xnwmCt8889,dpdxCt8889,Ct_effCt8889,sigmaRANSCt8889]=complete_wake_model_with_mixing2(X,VTCt8889,UCt8889,ly0d1,lz0d1,D,Ct8889,Uinf,tke10,L);
 
 
-[b4i1GB1,sigma4iGB1,b4i1B1,sigma4iB1,CopB1,CmB1,CcpB1,CcaB1,CmGB1,nsB1,nspaB1,nsGB1,xnwmB1,dpdxB1,Ct_effB1,sigmaRANSB1]=complete_wake_model_with_mixing2(X,VTB1,UB1,ly1,lz1,D,Ct6259,Uinf,tke10,L);
-[b4i1GB5,sigma4iGB5,b4i1B5,sigma4iB5,CopB5,CmB5,CcpB5,CcaB5,CmGB5,nsB5,nspaB5,nsGB5,xnwmB5,dpdxB5,Ct_effB5,sigmaRANSB5]=complete_wake_model_with_mixing2(X,VTB5,UB5,ly5,lz5,D,Ct6259,Uinf,tke10,L);
-[b4i1GB10,sigma4iGB10,b4i1B10,sigma4iB10,CopB10,CmB10,CcpB10,CcaB10,CmGB10,nsB10,nspaB10,nsGB10,xnwmB10,dpdxB10,Ct_effB10,sigmaRANSB10]=complete_wake_model_with_mixing2(X,VTB10,UB10,ly10,lz10,D,Ct6259,Uinf,tke10,L);
-[b4i1GB20,sigma4iGB20,b4i1B20,sigma4iB20,CopB20,CmB20,CcpB20,CcaB20,CmGB20,nsB20,nspaB20,nsGB20,xnwmB20,dpdxB20,Ct_effB20,sigmaRANSB20]=complete_wake_model_with_mixing2(X,VTB20,UB20,ly20,lz20,D,Ct6259,Uinf,tke10,L);
+[b4i1GB1,sigma4iGB1,b4i1B1,sigma4iB1,CopB1,CmB1,CcpB1,CmGB1,nsB1,nspaB1,nsGB1,xnwmB1,dpdxB1,Ct_effB1,sigmaRANSB1]=complete_wake_model_with_mixing2(X,VTB1,UB1,ly1,lz1,D,Ct6259,Uinf,tke10,L);
+[b4i1GB5,sigma4iGB5,b4i1B5,sigma4iB5,CopB5,CmB5,CcpB5,CmGB5,nsB5,nspaB5,nsGB5,xnwmB5,dpdxB5,Ct_effB5,sigmaRANSB5]=complete_wake_model_with_mixing2(X,VTB5,UB5,ly5,lz5,D,Ct6259,Uinf,tke10,L);
+[b4i1GB10,sigma4iGB10,b4i1B10,sigma4iB10,CopB10,CmB10,CcpB10,CmGB10,nsB10,nspaB10,nsGB10,xnwmB10,dpdxB10,Ct_effB10,sigmaRANSB10]=complete_wake_model_with_mixing2(X,VTB10,UB10,ly10,lz10,D,Ct6259,Uinf,tke10,L);
+[b4i1GB20,sigma4iGB20,b4i1B20,sigma4iB20,CopB20,CmB20,CcpB20,CmGB20,nsB20,nspaB20,nsGB20,xnwmB20,dpdxB20,Ct_effB20,sigmaRANSB20]=complete_wake_model_with_mixing2(X,VTB20,UB20,ly20,lz20,D,Ct6259,Uinf,tke10,L);
 
-[b4i1GTi1,sigma4iGTi1,b4i1Ti1,sigma4iTi1,CopTi1,CmTi1,CcpTi1,CcaTi1,CmGTi1,nsTi1,nspaTi1,nsGTi1,xnwmTi1,dpdxTi1,Ct_effTi1,sigmaRANSTi1]=complete_wake_model_with_mixing2(X,VTTi1,UTi1,ly0d1,lz0d1,D,Ct6259,Uinf,tke1,L);
-[b4i1GTi5,sigma4iGTi5,b4i1Ti5,sigma4iTi5,CopTi5,CmTi5,CcpTi5,CcaTi5,CmGTi5,nsTi5,nspaTi5,nsGTi5,xnwmTi5,dpdxTi5,Ct_effTi5,sigmaRANSTi5]=complete_wake_model_with_mixing2(X,VTTi5,UTi5,ly0d1,lz0d1,D,Ct6259,Uinf,tke5,L);
-[b4i1GTi10,sigma4iGTi10,b4i1Ti10,sigma4iTi10,CopTi10,CmTi10,CcpTi10,CcaTi10,CmGTi10,nsTi10,nspaTi10,nsGTi10,xnwmTi10,dpdxTi10,Ct_effTi10,sigmaRANSTi10]=complete_wake_model_with_mixing2(X,VTTi10,UTi10,ly0d1,lz0d1,D,Ct6259,Uinf,tke10,L);
-[b4i1GTi20,sigma4iGTi20,b4i1Ti20,sigma4iTi20,CopTi20,CmTi20,CcpTi20,CcaTi20,CmGTi20,nsTi20,nspaTi20,nsGTi20,xnwmTi20,dpdxTi20,Ct_effTi20,sigmaRANSTi20]=complete_wake_model_with_mixing2(X,VTTi20,UTi20,ly0d1,lz0d1,D,Ct6259,Uinf,tke20,L);
+[b4i1GTi1,sigma4iGTi1,b4i1Ti1,sigma4iTi1,CopTi1,CmTi1,CcpTi1,CmGTi1,nsTi1,nspaTi1,nsGTi1,xnwmTi1,dpdxTi1,Ct_effTi1,sigmaRANSTi1]=complete_wake_model_with_mixing2(X,VTTi1,UTi1,ly0d1,lz0d1,D,Ct6259,Uinf,tke1,L);
+[b4i1GTi5,sigma4iGTi5,b4i1Ti5,sigma4iTi5,CopTi5,CmTi5,CcpTi5,CmGTi5,nsTi5,nspaTi5,nsGTi5,xnwmTi5,dpdxTi5,Ct_effTi5,sigmaRANSTi5]=complete_wake_model_with_mixing2(X,VTTi5,UTi5,ly0d1,lz0d1,D,Ct6259,Uinf,tke5,L);
+[b4i1GTi10,sigma4iGTi10,b4i1Ti10,sigma4iTi10,CopTi10,CmTi10,CcpTi10,CmGTi10,nsTi10,nspaTi10,nsGTi10,xnwmTi10,dpdxTi10,Ct_effTi10,sigmaRANSTi10]=complete_wake_model_with_mixing2(X,VTTi10,UTi10,ly0d1,lz0d1,D,Ct6259,Uinf,tke10,L);
+[b4i1GTi20,sigma4iGTi20,b4i1Ti20,sigma4iTi20,CopTi20,CmTi20,CcpTi20,CmGTi20,nsTi20,nspaTi20,nsGTi20,xnwmTi20,dpdxTi20,Ct_effTi20,sigmaRANSTi20]=complete_wake_model_with_mixing2(X,VTTi20,UTi20,ly0d1,lz0d1,D,Ct6259,Uinf,tke20,L);
 
 
 
@@ -947,6 +946,12 @@ rmsepTi20 = sqrt(msepTi20);% root mean squre error
 %-----------5. Examination of the velocity profile at different downstream locations
 % compare the results predicted by different models against simulation
 % results
+
+% For BP model, the start of the far wake position needs to be closer to
+% the turbine than the proposed model predicts. The default setting for BP
+% model is that the far wake starts at 2D. It is recommended to change that
+% into 1D in the function, complete_wake_model_with_mixing2. In the section
+% where it calculates the BP model, change 'Xipa = X-80*ones(n,1);' to 'Xipa = X-40*ones(n,1);'.
 
 % calculate the velocity profile along the spanwise direction at the start
 % of the far wake and x=5D
